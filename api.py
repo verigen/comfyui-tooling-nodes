@@ -68,6 +68,7 @@ model_names = {
     "Krea2": "krea2",
     "MOSSImage": "moss-image",
     "Flux3": "flux3",
+    "Fibo2": "fibo2",
 }
 
 gguf_architectures = {
